@@ -1,0 +1,13 @@
+xử lý logic, nghiệp vụ, gọi repository để lấy dữ liệu và trả về cho handler
+
+ví dụ: 
+-lấy dữ liệu user từ database, xử lý tính toán và trả về cho handler
+-kiểm tra email, mã hóa password trước khi lưu vào database
+
+tương tác với repository, utils
+
+logic nghiệp vụ chứa trong service(business rules)
+
+Phụ thuộc vào repository, utils(trừ handler)
+
+minh họa vai trò: đầu bếp

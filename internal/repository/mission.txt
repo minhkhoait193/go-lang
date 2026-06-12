@@ -1,0 +1,11 @@
+lưu và truy vấn dữ liệu với database
+
+ví dụ: lưu slice user vào file json hoặc database, xuất data từ file 
+
+tương tác với database, utils
+
+logic: CRUD(Create, Read, Update, Delete)
+
+không phụ thuộc vào service và handler
+
+minh họa vai trò: kho

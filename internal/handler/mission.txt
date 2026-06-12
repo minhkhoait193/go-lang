@@ -1,0 +1,12 @@
+Gọi service, trả response
+
+ví dụ: nhận request từ client, gửi cho service xử lý và trả response về client
+Parse JSON,trả 201, 200, 404, 400, 500 
+
+tương tác với client,service
+
+logic chứa http request response 
+
+Phụ thuộc vào service,gin
+
+minh họa vai trò: nhân viên lễ tân
